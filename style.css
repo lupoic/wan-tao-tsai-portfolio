@@ -2673,3 +2673,406 @@ blockquote {
     line-height: 1.02;
   }
 }
+
+/* ========================================
+   AURA DESKTOP SPACING FIX
+======================================== */
+
+/* ========================================
+   CASE STUDY LAYOUT CORRECTIONS
+======================================== */
+
+/* Concept validation box */
+.testing-panel > .eyebrow {
+  margin: 0 0 18px;
+}
+
+.testing-panel > h3 {
+  max-width: 850px;
+  margin: 0 0 24px;
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.12;
+}
+
+.testing-panel > p:last-child {
+  max-width: 1100px;
+  margin: 0;
+  color: #6d665f;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* Skills demonstrated */
+.case-skills .eyebrow {
+  margin-bottom: 25px;
+}
+
+.case-skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-skills li {
+  padding: 12px 18px;
+  border: 1px solid #bdb3aa;
+  border-radius: 100px;
+  color: #5f5752;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+/* Desktop only */
+@media (min-width: 769px) {
+
+  /* Only AURA development timeline */
+  .aura-process-timeline > article {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 40px;
+    padding: 38px 0;
+    border-bottom: 1px solid #cfc6bd;
+  }
+
+  .aura-process-timeline > article:last-child {
+    border-bottom: 0;
+  }
+
+  .aura-process-timeline .timeline-number {
+    margin: 0;
+    color: #8a6e71;
+    font-size: 14px;
+    line-height: 1;
+  }
+
+  .aura-process-timeline .eyebrow {
+    margin: 0 0 12px;
+  }
+
+  .aura-process-timeline h3 {
+    margin: 0 0 15px;
+    font-size: 28px;
+    line-height: 1.15;
+  }
+
+  .aura-process-timeline article > div > p:last-child {
+    max-width: 900px;
+    margin: 0;
+    color: #6d665f;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  /* Pink reflection boxes */
+  .reflection-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 75px;
+  }
+
+  .reflection-panel h3 {
+    max-width: 620px;
+    font-size: clamp(34px, 2.8vw, 48px);
+    line-height: 1.1;
+  }
+
+  /* Retail Futures four-stage journey */
+  .journey-grid > article:not(.journey-stage) {
+    min-width: 0;
+    padding: 32px;
+    border-right: 1px solid #cfc6bd;
+    border-bottom: 1px solid #cfc6bd;
+    box-sizing: border-box;
+  }
+
+  .journey-grid > article:not(.journey-stage) h3 {
+    margin: 0 0 15px;
+    font-size: 26px;
+    line-height: 1.15;
+  }
+
+  .journey-grid > article:not(.journey-stage) > p:last-child {
+    margin: 0;
+    color: #6d665f;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+}
+
+/* Mobile only */
+@media (max-width: 768px) {
+
+  /* More space around Wansé headings */
+  body.wanse-page .case-study-page {
+    width: 100%;
+    padding: 70px 24px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  body.wanse-page .case-section-content,
+  body.wanse-page .case-section-heading {
+    min-width: 0;
+  }
+
+  body.wanse-page .case-section-content > h2 {
+    font-size: clamp(36px, 10vw, 48px);
+    line-height: 1.08;
+  }
+
+  /* AURA timeline on mobile */
+  .aura-process-timeline > article {
+    padding: 28px 0;
+    border-bottom: 1px solid #cfc6bd;
+  }
+
+  .aura-process-timeline > article:last-child {
+    border-bottom: 0;
+  }
+
+  .aura-process-timeline .timeline-number {
+    margin-bottom: 12px;
+  }
+
+  .aura-process-timeline h3 {
+    margin: 10px 0 14px;
+    font-size: 27px;
+  }
+
+  .aura-process-timeline article > div > p:last-child {
+    margin: 0;
+    line-height: 1.65;
+  }
+
+  .testing-panel {
+    padding: 35px 24px;
+  }
+
+  .testing-panel > h3 {
+    font-size: 30px;
+  }
+}
+/* ========================================
+   FINAL TYPOGRAPHY & LAYOUT ADJUSTMENTS
+======================================== */
+
+/* 圖一：所有 Skills Demonstrated 標籤字體稍微放大 */
+.case-skills li,
+.skill-tags span {
+  padding: 14px 22px;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+/* 圖二：Target Consumer 桌面版重新排版 */
+@media (min-width: 769px) {
+  .persona-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 80px;
+    row-gap: 28px;
+    align-items: start;
+  }
+
+  .persona-panel > .eyebrow {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+  }
+
+  .persona-panel > h3 {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 500px;
+    margin: 0;
+    font-size: clamp(36px, 3vw, 48px);
+    line-height: 1.08;
+  }
+
+  .persona-panel > p:last-child {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    max-width: 650px;
+    margin: 0;
+    color: #625956;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+}
+
+/* 圖三：所有頁面最下方連結縮小 */
+.case-action-links a,
+.case-navigation > a {
+  font-size: clamp(22px, 2.2vw, 34px);
+  line-height: 1.2;
+}
+
+/* 保持 Target Consumer 手機版正常堆疊 */
+@media (max-width: 768px) {
+  .persona-panel > .eyebrow,
+  .persona-panel > h3,
+  .persona-panel > p:last-child {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .persona-panel > h3 {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1.1;
+  }
+
+  .persona-panel > p:last-child {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .case-action-links a,
+  .case-navigation > a {
+    font-size: 24px;
+  }
+}
+/* ========================================
+   FIX ONLY THE SIX REPORTED DESKTOP GRIDS
+======================================== */
+
+@media (min-width: 901px) {
+
+  /* 圖一與圖三：三欄內容 */
+  .fix-retail-cases,
+  .fix-aura-focus {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .fix-retail-cases > article,
+  .fix-aura-focus > article {
+    min-width: 0;
+    padding: 34px 30px;
+    box-sizing: border-box;
+  }
+
+  .fix-retail-cases h3,
+  .fix-aura-focus h3 {
+    margin: 0 0 18px;
+    font-size: 26px;
+    line-height: 1.15;
+  }
+
+  .fix-retail-cases > article > p:not(.eyebrow):not(.challenge-number),
+  .fix-aura-focus > article > p:not(.eyebrow):not(.challenge-number) {
+    font-size: 16px;
+    line-height: 1.6;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+
+
+  /* 圖二：AURA 五個旅程階段 */
+  .fix-aura-journey > article {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 30px;
+    padding: 28px 0;
+    border-bottom: 1px solid #cfc6bd;
+  }
+
+  .fix-aura-journey .timeline-number {
+    margin: 0;
+  }
+
+  .fix-aura-journey h3 {
+    margin: 8px 0 12px;
+    font-size: 26px;
+    line-height: 1.15;
+  }
+
+  .fix-aura-journey article > div > p:last-child {
+    max-width: 1000px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+
+  /* 圖四：四個未來情境 */
+  .fix-retail-scenarios {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .fix-retail-scenarios > article {
+    min-width: 0;
+    padding: 34px 30px;
+    box-sizing: border-box;
+  }
+
+  .fix-retail-scenarios h4 {
+    margin: 10px 0 22px;
+    font-size: 25px;
+    line-height: 1.15;
+  }
+
+  .fix-retail-scenarios > article > p:last-child {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+
+
+  /* 圖五：Recognition 四階段 */
+  .fix-retail-rituals {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .fix-retail-rituals > article {
+    min-width: 0;
+    padding: 34px 30px;
+    box-sizing: border-box;
+  }
+
+  .fix-retail-rituals h3 {
+    margin: 8px 0 20px;
+    font-size: 25px;
+    line-height: 1.15;
+  }
+
+  .fix-retail-rituals > article > p:last-child {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+
+
+  /* 圖六：三個 Recommendations */
+  .fix-retail-recommendations {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .fix-retail-recommendations > article {
+    min-width: 0;
+    padding: 38px 42px;
+    box-sizing: border-box;
+  }
+
+  .fix-retail-recommendations h3 {
+    margin: 8px 0 24px;
+    font-size: 27px;
+    line-height: 1.15;
+  }
+
+  .fix-retail-recommendations > article > p:last-child {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.65;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+}
